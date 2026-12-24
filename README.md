@@ -1,10 +1,10 @@
 # Hotel prices across booking sites: 17 snapshots, September 22 to October 10, 2026
 
 For each hotel, every booking site's nightly rate that Google Hotels listed for the same 2-night stay, reduced to a few
-columns: the going rate (the price most sites agree on), the cheapest price and the site that had it, whether that
-listing named a room, whether its room name matched the room at the going rate, whether fees were reported, and free
-cancellation. 17 snapshots taken September 22 to October 10, 2026, with 7,044 priced hotel rows in 368 cities, plus two
-files that price the same stays again a week later.
+columns: the going rate (the most common price among listings that name a room or offer free cancellation), the cheapest
+price and the site that had it, whether that listing named a room, whether its room name matched the room at the going
+rate, whether fees were reported, and free cancellation. 17 snapshots taken September 22 to October 10, 2026, with 7,044
+priced hotel rows in 368 cities, plus two files that price the same stays again a week later.
 
 - Version 1.0.0. License: [CC BY 4.0](LICENSE). Citation: [CITATION.cff](CITATION.cff) and [below](#license-and-citation).
 - Study page with the findings, charts and corrections: https://underbook.co/hotel-price-dispersion-study

@@ -3,7 +3,7 @@
  "name": "hotel-price-study",
  "id": "https://github.com/DPWonder/hotel-price-study",
  "title": "Hotel prices across booking sites: 17 snapshots, September 22 to October 10, 2026",
- "description": "7,044 hotel prices in 368 cities from 17 snapshots (September 22 to October 10, 2026): for each hotel, every booking site's nightly rate that Google Hotels listed for the same 2-night stay, reduced to the going rate (the price most sites agree on), the cheapest listing and the site that had it, whether that listing named a room, whether its room name matched, and free cancellation. Plus two week-later repeats of the same stays. One CSV per snapshot. Collected by Underbook; see README.md for the method and its limits.",
+ "description": "7,044 hotel prices in 368 cities from 17 snapshots (September 22 to October 10, 2026): for each hotel, every booking site's nightly rate that Google Hotels listed for the same 2-night stay, reduced to the going rate (the most common price among listings that name a room or offer free cancellation), the cheapest listing and the site that had it, whether that listing named a room, whether its room name matched, and free cancellation. Plus two week-later repeats of the same stays. One CSV per snapshot. Collected by Underbook; see README.md for the method and its limits.",
  "version": "1.0.0",
  "created": "2026-10-10T15:44:15Z",
  "homepage": "https://github.com/DPWonder/hotel-price-study",
